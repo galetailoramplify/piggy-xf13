@@ -1,4 +1,4 @@
-#  
+#  Experience piggy like never before with piggy no-ban Scripts, the #1 Script. Includes no clip and auto-collect for unbeatable performance.
 
 
 
